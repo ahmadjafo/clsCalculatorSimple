@@ -1,0 +1,27 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Backup & log files
+*.log
+*.bak
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Resharper & Rider
+_ReSharper*/
+*.DotSettings.user
+
+# Other IDE settings
+.idea/
